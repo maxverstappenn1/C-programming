@@ -23,7 +23,7 @@ int main() {
 
     }while( guessed_num != random_num);
     
-    printf("Congratulations the number is %d \n", random_num );
+    printf("Congratulations you guessed the number in %d guesses", no_of_guesses );
 
     return 0;
 }
